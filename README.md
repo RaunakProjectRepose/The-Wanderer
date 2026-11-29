@@ -1,4 +1,4 @@
-# Wanderer
+# The Wanderer
 
 A block-world survival sandbox about travelling instead of settling. You build a mobile camp that grows into a caravan, choose where to go and who comes with you, and a journal records the story of each journey.
 
