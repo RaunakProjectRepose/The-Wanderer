@@ -1,0 +1,14 @@
+{
+  "name": "Wanderer.UI",
+  "rootNamespace": "Wanderer.UI",
+  "references": ["Wanderer.Core", "Wanderer.Gameplay", "Unity.InputSystem"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

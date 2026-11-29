@@ -1,0 +1,28 @@
+{
+  "tileSize": 16,
+  "columns": 16,
+  "tiles": {
+    "grass_top": 0,
+    "grass_side": 1,
+    "dirt": 2,
+    "stone": 3,
+    "cobblestone": 4,
+    "sand": 5,
+    "gravel": 6,
+    "log_side": 7,
+    "log_top": 8,
+    "planks": 9,
+    "leaves": 10,
+    "snow": 11,
+    "snow_side": 12,
+    "ice": 13,
+    "water": 14,
+    "clay": 15,
+    "ore_iron": 16,
+    "ore_coal": 17,
+    "ore_copper": 18,
+    "ruin_brick": 19,
+    "ruin_brick_mossy": 20,
+    "amber_lamp": 21
+  }
+}

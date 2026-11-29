@@ -1,0 +1,14 @@
+{
+  "name": "Wanderer.Editor",
+  "rootNamespace": "Wanderer.Editor",
+  "references": ["Wanderer.Core", "Wanderer.World", "Wanderer.Gameplay", "Wanderer.UI"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
